@@ -1,0 +1,132 @@
+/* ========== GLOBAL ========== */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #0d0d0d;
+    color: #00ffcc;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    color: #00ffcc;
+    margin: 5px 0;
+}
+
+/* ========== CONTAINERS ========== */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 10px;
+}
+
+.section {
+    background-color: #111;
+    border: 2px solid #00ffcc;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 5px;
+    width: 300px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+/* ========== BUTTONS ========== */
+button {
+    background-color: #222;
+    color: #00ffcc;
+    border: 1px solid #00ffcc;
+    border-radius: 5px;
+    padding: 5px 10px;
+    margin: 2px 0;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #00ffcc;
+    color: #0d0d0d;
+    transform: scale(1.05);
+}
+
+/* ========== RESOURCE DISPLAYS ========== */
+#resources {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 10px;
+    background-color: #111;
+    border-bottom: 2px solid #00ffcc;
+}
+
+.resource {
+    margin: 5px 10px;
+    font-weight: bold;
+}
+
+/* ========== EVENT LOG ========== */
+#event-log {
+    background-color: #111;
+    border: 2px solid #00ffcc;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 10px;
+    height: 150px;
+    overflow-y: auto;
+    font-size: 12px;
+}
+
+/* ========== ACHIEVEMENTS ========== */
+#achievement-list {
+    background-color: #111;
+    border: 2px solid #ffcc00;
+    border-radius: 10px;
+    padding: 5px;
+    margin-top: 5px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+/* ========== SHOPS ========== */
+.shop-section {
+    background-color: #111;
+    border: 2px solid #ff00ff;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 5px 0;
+}
+
+.shop-section h3 {
+    color: #ff00ff;
+    margin-bottom: 5px;
+}
+
+/* ========== SCROLLBAR STYLING ========== */
+.section::-webkit-scrollbar,
+#event-log::-webkit-scrollbar,
+#achievement-list::-webkit-scrollbar {
+    width: 8px;
+}
+
+.section::-webkit-scrollbar-thumb,
+#event-log::-webkit-scrollbar-thumb,
+#achievement-list::-webkit-scrollbar-thumb {
+    background-color: #00ffcc;
+    border-radius: 4px;
+}
+
+.section::-webkit-scrollbar-track,
+#event-log::-webkit-scrollbar-track,
+#achievement-list::-webkit-scrollbar-track {
+    background-color: #111;
+}
+
+/* ========== FAST-PACED HIGHLIGHT FX ========== */
+.effect {
+    position: absolute;
+    font-size: 20px;
+    color: #ffcc00;
+    pointer-events: none;
+    transition: transform 1s ease-out, opacity 1s ease-out;
+}

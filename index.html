@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drug Tycoon</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <h1>💊 Drug Tycoon</h1>
+
+    <!-- ========== RESOURCES DISPLAY ========== -->
+    <div id="resources">
+        <div class="resource" id="usd">💰 $0</div>
+        <div class="resource" id="chemicals">🧪 0</div>
+        <div class="resource" id="energy">⚡ 0</div>
+        <div class="resource" id="reputation">⭐ 0</div>
+        <div class="resource" id="risk">🚨 0</div>
+        <div class="resource" id="gems-info">💎 0</div>
+        <div class="resource" id="rebirth-info">🔹 0</div>
+        <div class="resource" id="prestige-info">Prestige Points: 0</div>
+    </div>
+
+    <div class="container">
+
+        <!-- ========== PRODUCTS ========== -->
+        <div class="section" id="product-section">
+            <h2>Products</h2>
+            <div id="product-list"></div>
+        </div>
+
+        <!-- ========== UPGRADES ========== -->
+        <div class="section" id="upgrade-section">
+            <h2>Upgrades</h2>
+            <div id="upgrade-list"></div>
+        </div>
+
+        <!-- ========== MANAGERS / AUTOMATION ========== -->
+        <div class="section" id="automation-section">
+            <h2>Managers & Minions</h2>
+            <div id="automation-list"></div>
+        </div>
+
+        <!-- ========== MINI-GAMES ========== -->
+        <div class="section" id="minigame-section">
+            <h2>Mini-Games</h2>
+            <button id="hack-btn">Hack 💻</button>
+            <button id="smuggle-btn">Smuggle 🚚</button>
+            <button id="research-btn">Research 🧪</button>
+        </div>
+
+        <!-- ========== PRESTIGE / REBIRTH ========== -->
+        <div class="section" id="prestige-section">
+            <h2>Rebirth / Prestige</h2>
+            <button id="prestige-btn">Rebirth 🔹</button>
+        </div>
+
+        <!-- ========== ACHIEVEMENTS / GEMS ========== -->
+        <div class="section" id="achievement-section">
+            <h2>Achievements 💎</h2>
+            <div id="achievement-list"></div>
+        </div>
+
+        <!-- ========== EVENT LOG ========== -->
+        <div class="section" id="event-section">
+            <h2>Event Log 📰</h2>
+            <div id="event-log"></div>
+        </div>
+
+        <!-- ========== SHOPS ========== -->
+        <div class="section shop-section" id="gym-shop">
+            <h3>Gym Shop (Gems)</h3>
+            <div id="gym-shop-list">
+                <!-- dynamic gym shop upgrades go here -->
+            </div>
+        </div>
+
+        <div class="section shop-section" id="rebirth-shop">
+            <h3>Rebirth Shop (Rebirth Coins)</h3>
+            <div id="rebirth-shop-list">
+                <!-- dynamic rebirth shop upgrades go here -->
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ========== SERVICE WORKER REGISTRATION ========== -->
+    <script>
+        if('serviceWorker' in navigator){
+            navigator.serviceWorker.register('./service-worker.js')
+            .then(reg => console.log('Service Worker registered', reg))
+            .catch(err => console.log('Service Worker failed', err));
+        }
+    </script>
+
+    <!-- ========== MAIN JS ========== -->
+    <script src="main.js"></script>
+</body>
+</html>
